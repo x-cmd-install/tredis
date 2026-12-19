@@ -15,7 +15,7 @@
   binname: tredis
   visiblename: databases/tredis
   version: 1.2.0
-  origversion: 1.2.0_5
+  origversion: 1.2.0_6
   status: newest
   summary: Terminal UI for Redis
   maintainers:
