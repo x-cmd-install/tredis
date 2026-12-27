@@ -22,3 +22,15 @@
     - olgeni@freebsd.org
   categories:
     - databases
+- repo: vaur
+  srcname: tredis-bin
+  binname: tredis-bin
+  visiblename: tredis-bin
+  version: 1.2.0
+  origversion: 1.2.0-1
+  status: newest
+  summary: A terminal-based Redis data viewer and manager
+  maintainers:
+    - dominiquini@aur
+  licenses:
+    - MIT
