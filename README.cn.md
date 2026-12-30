@@ -46,12 +46,12 @@ x install tredis
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-30 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-30 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-07-02 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2026-01-03 | 10 | 3 | 2 | 2 | 1 | 38 |
-| last720d | 2025-01-08 | 10 | 3 | 2 | 2 | 1 | 43 |
+| 30d | 2026-11-30 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-31 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-10-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-03 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-04 | 10 | 3 | 2 | 2 | 1 | 38 |
+| last720d | 2025-01-09 | 10 | 3 | 2 | 2 | 1 | 43 |
 
 ## Release 资产
 
@@ -64,10 +64,6 @@ x install tredis
 | [tredis-x86_64-pc-windows-msvc.zip](https://github.com/huseyinbabal/tredis/releases/download/v1.2.0/tredis-x86_64-pc-windows-msvc.zip) | 1.4 MiB | `native/win/x64` |
 | [tredis-x86_64-unknown-linux-musl.tar.gz](https://github.com/huseyinbabal/tredis/releases/download/v1.2.0/tredis-x86_64-unknown-linux-musl.tar.gz) | 3.9 MiB | `native/linux/x64/musl` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/tredis) 上共有 **3** 个发行版报告此项目。**3** 个 ✅ 已是最新上游版本，**0** 个 ⚠️ 使用旧版本。
-
 ## 改进这些数据
 
 tredis 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `tredis` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -77,4 +73,4 @@ tredis 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261229.yml` · 2026-12-29T07:06:02Z._
+_数据快照: `data/card/261230.yml` · 2026-12-30T06:06:12Z._
